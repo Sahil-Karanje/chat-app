@@ -1,0 +1,182 @@
+.chatListContainer {
+  height: 100vh;
+  width: 100%;
+  max-width: 300px;
+  background-color: #111;
+  color: white;
+  padding: 20px;
+  box-sizing: border-box;
+  border-right: 1px solid #333;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  justify-content: space-between;
+}
+
+.chatListTitle {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #f1f1f1;
+}
+
+.chatSearchBar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.chatSearchBar input {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background-color: #1a1a1a;
+  color: white;
+  font-size: 14px;
+  min-width: 0;
+}
+
+.chatSearchBar input::placeholder {
+  color: #888;
+}
+
+.chatSearchBar button {
+  padding: 8px 12px;
+  background-color: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.chatSearchBar button:hover {
+  background-color: #27ae60;
+}
+
+.chatSearchResults {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px 0;
+  border-top: 1px solid #333;
+}
+
+.chatSearchItem {
+  padding: 10px;
+  border-bottom: 1px solid #333;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.chatSearchItem:hover {
+  background-color: #222;
+}
+
+.chatSearchItem strong {
+  color: #f1f1f1;
+}
+
+.chatSearchHint {
+  display: block;
+  font-size: 12px;
+  color: #888;
+  margin-top: 2px;
+}
+
+.chatList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.chatListItem {
+  padding: 12px;
+  border-radius: 8px;
+  background-color: #1a1a1a;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.chatListItem:hover {
+  background-color: #2a2a2a;
+}
+
+.chatListItem strong {
+  color: #f1f1f1;
+  font-size: 15px;
+}
+
+.chatListMeta {
+  font-size: 12px;
+  color: #888;
+  margin-top: 4px;
+}
+
+.chatLogout {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.logoutButton {
+  padding: 8px 16px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.logoutButton:hover {
+  background-color: #c0392b;
+}
+
+/* 🌐 Responsive Styles */
+@media (max-width: 600px) {
+  .chatListContainer {
+    height: 70vh;
+    max-width: 100%;
+    padding: 12px;
+    border-right: none;
+    border-bottom: 1px solid #333;
+  }
+
+  .chatListTitle {
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+
+  .chatSearchBar {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .chatSearchBar input,
+  .chatSearchBar button {
+    font-size: 13px;
+    width: 100%;
+  }
+
+  .chatListItem {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .chatListItem strong {
+    font-size: 14px;
+  }
+
+  .chatListMeta {
+    font-size: 11px;
+  }
+
+  .logoutButton {
+    width: 100%;
+    font-size: 13px;
+  }
+}
